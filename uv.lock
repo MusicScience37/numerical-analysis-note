@@ -1132,8 +1132,8 @@ wheels = [
 
 [[package]]
 name = "ms37-designs"
-version = "0.5.0"
-source = { git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?rev=549d3e6a95f289aac9061f44cfbdb977bc5de465#549d3e6a95f289aac9061f44cfbdb977bc5de465" }
+version = "0.6.1"
+source = { git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?tag=v0.6.1#072e7ddc075aaeb38f8b5cc325996483138b001f" }
 dependencies = [
     { name = "ok-palette-lab" },
     { name = "plotly" },
@@ -1367,7 +1367,7 @@ web = [
 requires-dist = [
     { name = "click", specifier = ">=8.5.0,<9" },
     { name = "kaleido", specifier = ">=1.5.0,<2" },
-    { name = "ms37-designs", git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?rev=549d3e6a95f289aac9061f44cfbdb977bc5de465" },
+    { name = "ms37-designs", git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?tag=v0.6.1" },
     { name = "msgpack", specifier = ">=1.2.4,<2" },
     { name = "pandas", specifier = ">=3.1.0,<4" },
     { name = "plotly", specifier = ">=7.1.0,<8" },
