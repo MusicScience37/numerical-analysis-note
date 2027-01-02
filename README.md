@@ -35,7 +35,7 @@
 
    ```shell
    cd <repository-root>
-   poetry sync
+   uv sync
    ```
 
 ### その他のコマンド

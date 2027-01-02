@@ -12,47 +12,47 @@ repos:
     hooks:
       - id: check_ten_maru
         name: Check ten and maru.
-        entry: poetry run python scripts/fix-ten-maru.py
+        entry: uv run python scripts/fix-ten-maru.py
         language: system
         files: "\\.(tex|md|rst)$"
       - id: check_filenames
         name: Check filenames
-        entry: poetry run python scripts/check-filename.py
+        entry: uv run python scripts/check-filename.py
         language: system
         exclude: "num_anal_plots/|_static|_templates"
       - id: format_tex_files
         name: Format TeX files
-        entry: poetry run python scripts/run-latexindent.py
+        entry: uv run python scripts/run-latexindent.py
         language: system
         files: "\\.(tex)$"
       - id: black
         name: black
         description: "Black: The uncompromising Python code formatter"
-        entry: poetry run black
+        entry: uv run black
         language: system
         require_serial: true
         types_or: [python, pyi]
       - id: isort
         name: isort
-        entry: poetry run isort
+        entry: uv run isort
         language: system
         require_serial: true
         types_or: [python, pyi]
       - id: pylint
         name: pylint
-        entry: poetry run pylint
+        entry: uv run pylint
         language: system
         require_serial: true
         types_or: [python]
       - id: flake8
         name: flake8
-        entry: poetry run flake8
+        entry: uv run flake8
         language: system
         require_serial: true
         types_or: [python]
       - id: mypy
         name: mypy
-        entry: poetry run mypy
+        entry: uv run mypy
         language: system
         require_serial: true
         types_or: [python]
